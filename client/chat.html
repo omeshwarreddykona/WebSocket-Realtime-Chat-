@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Chat Room</title>
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <h2>Chat Room</h2>
+  <div>
+    <label>Room Name:</label>
+    <input id="roomInput" placeholder="Enter room name">
+    <button id="joinBtn">Join Room</button>
+  </div>
+  <div id="chatBox" style="border:1px solid #000; height:300px; overflow:auto; margin-top:10px;"></div>
+  <input id="msgInput" placeholder="Type message">
+  <button id="sendBtn">Send</button>
+</body>
+</html>
